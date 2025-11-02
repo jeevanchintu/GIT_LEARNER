@@ -4,7 +4,8 @@ int a = 45;
 if(a%2 == 0){
 printf("It Is A Even Number");
 }
-else {
+else if {
 printf("It Is A Odd Number");
 }
+
 };
