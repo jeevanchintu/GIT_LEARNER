@@ -7,5 +7,7 @@ printf("It Is A Even Number");
 else if {
 printf("It Is A Odd Number");
 }
-
+else {
+printf("Invalid Number");
+}
 };
